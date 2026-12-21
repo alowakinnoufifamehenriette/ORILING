@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OriLing — Boussole pour un parcours linguistique réussi</title>
+    <meta
+      name="description"
+      content="OriLing : la bonne langue, le bon centre, le bon parcours. Orientation linguistique au Bénin et en Afrique de l’Ouest : centres, clubs de langues, pratique gratuite en 8 langues, coaching et opportunités internationales."
+    />
+    <meta name="theme-color" content="#3730a3" />
+    <meta name="author" content="OriLing" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fefce8'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%233730a3' stroke-width='5'/%3E%3Cpolygon points='41,23 35,35 23,41 29,29' fill='%23fb7d63'/%3E%3C/svg%3E" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OriLing" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="OriLing — Boussole pour un parcours linguistique réussi" />
+    <meta property="og:description" content="La bonne langue, le bon centre, le bon parcours : orientation linguistique, clubs, pratique gratuite et coaching au Bénin et en Afrique de l’Ouest." />
+    <!-- og:image : remplacer par l'URL ABSOLUE une fois le domaine défini, ex. https://votre-domaine/images/social/oriling-share-preview.jpg (voir README) -->
+    <meta property="og:image" content="images/social/oriling-share-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Étudiants souriants sur un campus avec des livres OriLing" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="OriLing — Boussole pour un parcours linguistique réussi" />
+    <meta name="twitter:description" content="La bonne langue, le bon centre, le bon parcours." />
+    <meta name="twitter:image" content="images/social/oriling-share-preview.jpg" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Organization","name":"OriLing","slogan":"Boussole pour un parcours linguistique réussi","description":"Plateforme d’orientation linguistique, d’accompagnement à l’apprentissage des langues et d’accès aux opportunités internationales.","email":"oriling.contact@gmail.com","areaServed":["Bénin","Ghana"],"sameAs":["https://www.facebook.com/profile.php?id=61591457047743","https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y"]}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=20261221" />
+    <script src="config.js?v=20261221" defer></script>
+    <script src="analytics.js?v=20261221" defer></script>
+    <script src="data/catalogue.js?v=20261221" defer></script>
+    <script src="data/practice.js?v=20261221" defer></script>
+    <script src="pratique.js?v=20261221" defer></script>
+    <script src="script.js?v=20261221" defer></script>
+  </head>
+  <body>
+    <noscript><div style="padding:1rem;background:#fff1f2;color:#9f1239;font-family:sans-serif;text-align:center;">OriLing nécessite JavaScript pour afficher le catalogue et les outils de pratique. Contact : oriling.contact@gmail.com</div></noscript>
+    <!-- ================= EN-TÊTE & NAVIGATION ================= -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#accueil" class="brand-logo" data-route="accueil" aria-label="OriLing Accueil">
+          <span class="logo-emblem" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polygon points="15 9 13 13 9 15 11 11 15 9" fill="#FB7D63" stroke="#FB7D63"></polygon>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Ori<span class="accent-coral">L</span>ing</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigation principale">
+          <a href="#accueil" class="nav-item active" data-route="accueil" data-i18n="navHome">Accueil</a>
+          <a href="#orientation" class="nav-item" data-route="orientation" data-i18n="navOrientation">Orientation</a>
+          <a href="#partenaires" class="nav-item" data-route="partenaires" data-i18n="navPartners">Trouver un centre</a>
+          <a href="#centres" class="nav-item" data-route="centres" data-i18n="navDirectory">Clubs & Espaces</a>
+          <a href="#practice" class="nav-item" data-route="practice" data-i18n="navPractice">Pratique gratuite</a>
+          <a href="#challenges" class="nav-item" data-route="challenges" data-i18n="navChallenges">Challenges</a>
+          <a href="#coaching" class="nav-item" data-route="coaching" data-i18n="navCoaching">Offres & Coaching</a>
+          <a href="#opportunites" class="nav-item" data-route="opportunites" data-i18n="navOpportunities">Opportunités</a>
+          <a href="#communaute" class="nav-item" data-route="communaute" data-i18n="navCommunity">Communauté</a>
+          <a href="#passeport" class="nav-item" data-route="passeport" data-i18n="navPassport">Passeport</a>
+          <a href="#collaborer" class="nav-item nav-item-cta" data-route="collaborer" data-i18n="navCollab">Collaborer</a>
+        </nav>
+
+        <div class="header-controls">
+          <div class="lang-toggle" role="group" aria-label="Langue d'interface">
+            <button type="button" class="lang-btn active" data-ui-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-ui-lang="en">EN</button>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="auth-header-btn" data-i18n="btnProfile">Mon profil</button>
+          <button type="button" class="mobile-toggle-btn" id="mobile-toggle-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">☰</button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer hidden" id="mobile-drawer">
+        <a href="#accueil" class="mobile-nav-item active" data-route="accueil" data-i18n="navHome">Accueil</a>
+        <a href="#orientation" class="mobile-nav-item" data-route="orientation" data-i18n="navOrientation">Orientation</a>
+        <a href="#partenaires" class="mobile-nav-item" data-route="partenaires" data-i18n="navPartners">Trouver un centre</a>
+        <a href="#centres" class="mobile-nav-item" data-route="centres" data-i18n="navDirectory">Clubs & Espaces</a>
+        <a href="#practice" class="mobile-nav-item" data-route="practice" data-i18n="navPractice">Pratique gratuite</a>
+        <a href="#challenges" class="mobile-nav-item" data-route="challenges" data-i18n="navChallenges">Challenges</a>
+        <a href="#coaching" class="mobile-nav-item" data-route="coaching" data-i18n="navCoaching">Offres & Coaching</a>
+        <a href="#opportunites" class="mobile-nav-item" data-route="opportunites" data-i18n="navOpportunities">Opportunités</a>
+        <a href="#communaute" class="mobile-nav-item" data-route="communaute" data-i18n="navCommunity">Communauté</a>
+        <a href="#passeport" class="mobile-nav-item" data-route="passeport" data-i18n="navPassport">Passeport</a>
+        <a href="#collaborer" class="mobile-nav-item" data-route="collaborer" data-i18n="navCollab">Collaborer</a>
+        <button type="button" class="btn btn-primary btn-full" id="auth-mobile-btn" data-i18n="btnProfile">Mon profil</button>
+      </div>
+    </header>
+
+    <!-- ================= CONTENU PRINCIPAL ================= -->
+    <main id="main-app" class="main-app">
+      <!-- 1. ACCUEIL -->
+      <section id="view-accueil" class="view-section active">
+        <div class="hero-band decor-gradient">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <div class="pill-badge">
+                <span class="brand-inline">Ori<span class="accent-coral">L</span>ing</span> — <span data-i18n="signatureText">Boussole pour un parcours linguistique réussi.</span>
+              </div>
+              <h1 data-i18n="heroTitle">Une langue peut ouvrir des portes. Trouvons ensemble celle qui vous mènera plus loin.</h1>
+              <p class="hero-subtitle" data-i18n="heroSubtitle">
+                La bonne langue, le bon centre, le bon parcours : faites-vous orienter vers un centre, des clubs, des espaces culturels ou pratiquez gratuitement sur OriLing.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#orientation" class="btn btn-accent btn-lg" data-route="orientation" data-track="cta_click" data-t-button="hero_find_pathway" data-t-section="accueil" data-i18n="ctaOrientation">Trouver mon parcours</a>
+                <a href="#practice" class="btn btn-outline btn-lg" data-route="practice" data-track="cta_click" data-t-button="hero_free_practice" data-t-section="accueil" data-i18n="ctaPractice">Pratiquer gratuitement (8 langues)</a>
+              </div>
+              <div class="hero-proof-line">
+                <span class="proof-spark">✦</span>
+                <span data-i18n="impactHeadline">5+ ans d’expérience. Plus de 500 personnes déjà orientées vers des solutions linguistiques adaptées à leurs objectifs.</span>
+              </div>
+            </div>
+
+            <div class="hero-visual-card">
+              <div class="visual-frame">
+                <img src="images/hero/oriling-home-hero.jpg" srcset="images/hero/oriling-home-hero-560.jpg 560w, images/hero/oriling-home-hero.jpg 1000w" sizes="(min-width: 920px) 480px, 92vw" width="1000" height="1247" alt="Trois étudiants souriants qui discutent sur un campus, des livres OriLing à la main" class="hero-photo" fetchpriority="high" data-fallback="hero" />
+                              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="section-block container">
+<div class="card-surface centre-band">
+<div><h2>Trouvez votre centre linguistique au Bénin ou au Ghana</h2>
+<a href="#partenaires" class="btn btn-accent btn-lg" data-route="partenaires">Trouver mon centre</a></div>
+<div><div class="band-country"><h3>Bénin</h3><div class="band-cities"><a href="#partenaires" class="btn btn-outline" data-route="partenaires" data-city="Cotonou">Cotonou</a><a href="#partenaires" class="btn btn-outline" data-route="partenaires" data-city="Abomey-Calavi">Abomey-Calavi</a><a href="#partenaires" class="btn btn-outline" data-route="partenaires" data-city="Porto-Novo">Porto-Novo</a><a href="#partenaires" class="btn btn-outline" data-route="partenaires" data-city="Parakou">Parakou</a></div></div><div class="band-country"><h3>Ghana</h3><div class="band-cities"><a href="#partenaires" class="btn btn-outline" data-route="partenaires" data-city="Accra">Accra</a></div></div></div>
+</div>
+</section>
+
+<section class="section-block container" id="piliers">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="pillarsEyebrow">Les six piliers d’OriLing</span>
+            <h2 data-i18n="pillarsTitle">Une plateforme complète pour votre parcours linguistique</h2>
+          </div>
+          <div class="grid-3 pillars-grid">
+            <article class="feature-card">
+              <div>
+                <div class="icon-box" aria-hidden="true">🧭</div>
+                <h3 data-i18n="pillar1Title">OriLing Orientation</h3>
+                <p data-i18n="pillar1Desc">Identifiez le centre linguistique ou le club qui correspond à votre projet : langue, objectif, ville, budget et niveau.</p>
+              </div>
+              <a href="#orientation" class="text-link" data-route="orientation" data-track="pillar_click" data-t-pillar="orientation" data-i18n="pillar1Cta">Trouver mon parcours →</a>
+            </article>
+            <article class="feature-card">
+              <div>
+                <div class="icon-box" aria-hidden="true">🎙️</div>
+                <h3 data-i18n="pillar2Title">OriLing Practice</h3>
+                <p data-i18n="pillar2Desc">Pratiquez gratuitement en 8 langues et progressez grâce aux défis, au English Immersion Kit et au French Learning Guide.</p>
+              </div>
+              <a href="#practice" class="text-link" data-route="practice" data-track="pillar_click" data-t-pillar="practice" data-i18n="pillar2Cta">Pratiquer →</a>
+            </article>
+            <article class="feature-card">
+              <div>
+                <div class="icon-box" aria-hidden="true">🎯</div>
+                <h3 data-i18n="pillar3Title">OriLing Coaching</h3>
+                <p data-i18n="pillar3Desc">Un accompagnement personnalisé VIP, sur 3 ou 6 mois, pour avancer avec un suivi individuel.</p>
+              </div>
+              <a href="#coaching" class="text-link" data-route="coaching" data-track="pillar_click" data-t-pillar="coaching" data-i18n="pillar3Cta">Découvrir le coaching →</a>
+            </article>
+            <article class="feature-card">
+              <div>
+                <div class="icon-box" aria-hidden="true">🌍</div>
+                <h3 data-i18n="pillar4Title">OriLing Opportunities</h3>
+                <p data-i18n="pillar4Desc">Certifications officielles, ressources pour évaluer son niveau et veille sur les opportunités internationales.</p>
+              </div>
+              <a href="#opportunites" class="text-link" data-route="opportunites" data-track="pillar_click" data-t-pillar="opportunities" data-i18n="pillar4Cta">Voir les opportunités →</a>
+            </article>
+            <article class="feature-card">
+              <div>
+                <div class="icon-box" aria-hidden="true">💬</div>
+                <h3 data-i18n="pillar5Title">OriLing Community</h3>
+                <p data-i18n="pillar5Desc">Clubs, échanges et espaces culturels pour pratiquer avec d’autres personnes à Cotonou, Abomey-Calavi, Porto-Novo, Parakou et Accra.</p>
+              </div>
+              <a href="#communaute" class="text-link" data-route="communaute" data-track="pillar_click" data-t-pillar="community" data-i18n="pillar5Cta">Rejoindre la communauté →</a>
+            </article>
+            <article class="feature-card">
+              <div>
+                <div class="icon-box" aria-hidden="true">🛂</div>
+                <h3 data-i18n="pillar6Title">My Language Passport</h3>
+                <p data-i18n="pillar6Desc">Gardez la trace de vos objectifs et de votre progression, enregistrés sur votre appareil.</p>
+              </div>
+              <a href="#passeport" class="text-link" data-route="passeport" data-track="pillar_click" data-t-pillar="passport" data-i18n="pillar6Cta">Ouvrir mon passeport →</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block bg-soft-band">
+          <div class="container">
+            <div class="grid-2" style="align-items:center;gap:2.25rem;">
+              <div>
+                <span class="eyebrow" data-i18n="aboutEyebrow">À propos d’OriLing</span>
+                <h2 data-i18n="aboutTitle">Boussole pour un parcours linguistique réussi</h2>
+                <p data-i18n="aboutBody1">OriLing est une plateforme d’orientation linguistique, de pratique multilingue et d’accompagnement. Depuis plus de cinq ans, nous aidons les personnes à identifier les formations, les centres, les clubs et les ressources linguistiques correspondant à leurs objectifs.</p>
+                <p data-i18n="aboutBody2">Forts de plus de 500 personnes orientées, nous poursuivons notre ambition : faciliter l’accès aux langues et permettre à chacun de construire un parcours adapté à ses projets académiques, professionnels et personnels.</p>
+                <div class="social-row">
+                  <a href="https://www.facebook.com/profile.php?id=61591457047743" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-track="social_click" data-t-network="facebook" data-t-location="accueil">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+                    <span data-i18n="followFb">Suivre OriLing sur Facebook</span>
+                  </a>
+                  <a href="https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-track="social_click" data-t-network="whatsapp_channel" data-t-location="accueil">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.63a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.19-1.24-6.19-3.51-8.42ZM12.07 21.84a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.93 9.9Z"/></svg>
+                    <span data-i18n="joinWaChannel">Rejoindre notre chaîne WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="grid-2 about-stats">
+                <div class="stat-card">
+                  <strong class="stat-value">5+</strong>
+                  <span class="small-muted" data-i18n="kpiExperience">Années d’expérience en orientation linguistique</span>
+                </div>
+                <div class="stat-card decor-gradient">
+                  <strong class="stat-value">500+</strong>
+                  <span class="small-muted" data-i18n="kpiOriented">Personnes déjà orientées vers des solutions linguistiques adaptées</span>
+                </div>
+                <div class="stat-card">
+                  <strong class="stat-value">8</strong>
+                  <span class="small-muted" data-i18n="kpiLanguages">Langues disponibles en pratique gratuite sur OriLing</span>
+                </div>
+                <div class="stat-card">
+                  <strong class="stat-value" id="stat-structures-count">16</strong>
+                  <span class="small-muted" id="stat-structures-label">Clubs de langues et espaces culturels référencés</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block container">
+          <div class="grid-2">
+            <div class="card-surface card-flex-col">
+              <div>
+                <span class="badge badge-verified">0 FCFA</span>
+                <h3>Pratique gratuite ouverte à tous</h3>
+                <ul class="clean-list">
+                  <li>✓ Découverte et exercices fondamentaux en 8 langues</li>
+                  <li>✓ Défis linguistiques 7, 14 et 30 jours</li>
+                  <li>✓ Consultation des clubs et espaces culturels</li>
+                </ul>
+              </div>
+              <a href="#practice" class="btn btn-outline btn-sm" style="margin-top:1.1rem;width:fit-content;" data-route="practice" data-track="offer_click" data-t-offer="FREE" data-t-action="start_free" data-t-location="accueil">Commencer gratuitement</a>
+            </div>
+            <div class="card-surface card-flex-col decor-gradient">
+              <div>
+                <span class="badge badge-accent">Kit numérique & Coaching</span>
+                <h3>Practice Plus & VIP Coaching</h3>
+                <p class="small-muted">English Immersion Kit « 90 Jours d’immersion en Anglais avec Ori<span class="accent-coral">L</span>ing » (20 000 FCFA) et French Learning Guide (30 000 FCFA) sur Chariow, ou coaching individuel sur 3 mois (80 000 FCFA kit compris) et 6 mois (140 000 FCFA kit compris).</p>
+              </div>
+              <a href="#coaching" class="btn btn-accent btn-sm" style="margin-top:1rem;width:fit-content;" data-route="coaching" data-track="offer_click" data-t-offer="PRACTICE_PLUS" data-t-action="discover_offers" data-t-location="accueil">Découvrir les offres</a>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 2. ORIENTATION -->
+      <section id="view-orientation" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header">
+            <span class="eyebrow">Ori<span class="accent-coral">L</span>ing Orientation</span>
+            <h1>Recevez votre orientation linguistique personnalisée</h1>
+            <p>Plus de 500 personnes ont déjà bénéficié de nos orientations linguistiques. Sélectionnez l’une des quatre voies ou transmettez votre demande directement sur WhatsApp.</p>
+          </div>
+          <div class="grid-4" style="margin-bottom:1.75rem;">
+            <a href="#partenaires" class="soft-box choice-pillar" data-route="partenaires"><strong>1. Centre de langue</strong><br/><span class="small-muted">Cotonou, Calavi, Porto-Novo, Parakou, Accra</span></a>
+            <button type="button" class="soft-box choice-pillar jump-directory" data-cat="club"><strong>2. Clubs de langues</strong><br/><span class="small-muted">Bénin & Ghana</span></button>
+            <button type="button" class="soft-box choice-pillar jump-directory" data-cat="espace_culturel"><strong>3. Espaces culturels</strong><br/><span class="small-muted">CCC & American Spaces</span></button>
+            <a href="#practice" class="soft-box choice-pillar" data-route="practice"><strong>4. Pratique gratuite</strong><br/><span class="small-muted">8 langues sur OriLing</span></a>
+          </div>
+          <div class="grid-orientation">
+            <div class="form-stack">
+              <form id="orientation-form" class="card-surface form-stack" novalidate>
+                <h2>Votre demande d’orientation</h2>
+                <div class="form-grid-2">
+                  <div class="field"><label for="ori-name">Nom et prénom *</label><input type="text" id="ori-name" required /></div>
+                  <div class="field"><label for="ori-email">E-mail *</label><input type="email" id="ori-email" required /></div>
+                  <div class="field"><label for="ori-whatsapp">WhatsApp *</label><input type="tel" id="ori-whatsapp" required /></div>
+                  <div class="field"><label for="ori-location">Pays et ville *</label><input type="text" id="ori-location" required /></div>
+                  <div class="field"><label for="ori-language">Langue souhaitée *</label><select id="ori-language" required><option value="">Choisir</option><option>Français</option><option>Anglais</option><option>Mandarin</option><option>Allemand</option><option>Espagnol</option><option>Portugais</option><option>Italien</option><option>Russe</option></select></div>
+                  <div class="field"><label for="ori-goal">Objectif *</label><select id="ori-goal" required><option value="">Choisir</option><option>Étudier à l'étranger</option><option>Obtenir une bourse</option><option>Travailler à l'international</option><option>Développer son activité</option><option>Voyager</option><option>Communiquer avec d'autres pays</option><option>Apprendre par passion</option></select></div>
+                  <div class="field"><label for="ori-level">Niveau actuel</label><select id="ori-level"><option>Débutant</option><option>Intermédiaire</option><option>Avancé</option><option value="Non déterminé">Non déterminé (auto-évaluation)</option></select></div>
+                  <div class="field"><label for="ori-format">Préférence</label><select id="ori-format"><option>Présentiel</option><option>En ligne</option><option>Indifférent</option></select></div>
+                  <div class="field"><label for="ori-type">Type de structure</label><select id="ori-type"><option value="">Indifférent</option><option value="centre">Centre linguistique</option><option value="club">Club de langues</option><option value="espace">Espace culturel</option></select></div>
+                  <div class="field"><label for="ori-budget">Budget (FCFA)</label><select id="ori-budget"><option>Pratique gratuite (0 FCFA)</option><option>Moins de 25 000 FCFA / mois</option><option>25 000 – 50 000 FCFA / mois</option><option>50 000 – 100 000 FCFA / mois</option><option>Plus de 100 000 FCFA / mois</option></select></div>
+                  <div class="field"><label for="ori-availability">Disponibilité / Centre souhaité</label><input type="text" id="ori-availability" /></div>
+                </div>
+                <div id="ori-minitest-box" class="soft-box decor-gradient hidden"></div>
+                <label class="consent-row"><input type="checkbox" id="ori-consent" /> <span>J’accepte de transmettre ces informations à l’équipe Ori<span class="accent-coral">L</span>ing via WhatsApp pour traiter ma demande.</span></label>
+                <div id="ori-feedback" class="feedback-box hidden"></div>
+                <button type="submit" class="btn btn-accent btn-lg btn-full">Préparer et envoyer sur WhatsApp</button>
+              </form>
+              <div id="ori-pathway-output" class="hidden"></div>
+            </div>
+            <aside class="card-surface decor-gradient">
+              <h3>Accompagnement Ori<span class="accent-coral">L</span>ing</h3>
+              <ul class="clean-list"><li><strong>+500 personnes orientées :</strong> un accompagnement clair et neutre vers la bonne solution.</li><li><strong>Envoi direct :</strong> votre récapitulatif s’ouvre directement vers notre WhatsApp officiel.</li></ul>
+              <div class="soft-divider"></div>
+              <a href="https://wa.me/22943377431" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" data-track="contact_click" data-t-method="whatsapp" data-t-location="orientation">WhatsApp +229 43 37 74 31</a>
+              <a href="mailto:oriling.contact@gmail.com" class="btn btn-outline btn-full" style="margin-top:0.6rem;" data-track="contact_click" data-t-method="email" data-t-location="orientation">oriling.contact@gmail.com</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. LANGUAGE PARTNERS -->
+      <section id="view-partenaires" class="view-section hidden">
+<div class="container page-wrap">
+<div class="page-header">
+<h1 id="cf-title">Trouvez votre centre linguistique au Bénin ou au Ghana</h1>
+<p>Dites-nous votre ville et votre objectif : OriLing vous oriente vers le centre qui vous correspond, sans que vous ayez à faire le tour vous-même.</p>
+</div>
+<form id="centre-form" class="card-surface form-stack centre-form">
+<fieldset class="step"><legend>1. Choisissez votre ville</legend>
+<div class="country-grid">
+<div class="country"><h3>Bénin</h3><div class="city-set"><label class="city-chip"><input type="radio" name="cf-city" value="Cotonou" required/><span>Cotonou</span></label><label class="city-chip"><input type="radio" name="cf-city" value="Abomey-Calavi" required/><span>Abomey-Calavi</span></label><label class="city-chip"><input type="radio" name="cf-city" value="Porto-Novo" required/><span>Porto-Novo</span></label><label class="city-chip"><input type="radio" name="cf-city" value="Parakou" required/><span>Parakou</span></label></div></div>
+<div class="country"><h3>Ghana</h3><div class="city-set"><label class="city-chip"><input type="radio" name="cf-city" value="Accra" required/><span>Accra</span></label></div></div>
+</div></fieldset>
+<fieldset class="step"><legend>2. Décrivez votre projet</legend><div class="form-grid-2">
+<div class="field"><label for="cf-lang">Langue à apprendre *</label><select id="cf-lang" required><option value="">Choisir</option><option>Anglais</option><option>Français</option><option>Chinois (mandarin)</option><option>Espagnol</option><option>Allemand</option><option>Autre</option></select></div>
+<div class="field"><label for="cf-goal">Pourquoi ? *</label><select id="cf-goal" required><option value="">Choisir</option><option>Travail et carrière</option><option>Études à l’étranger</option><option>Voyage ou immigration</option><option>Examen ou certification</option><option>Commerce et affaires</option><option>Aisance à l’oral</option></select></div>
+<div class="field"><label for="cf-level">Votre niveau *</label><select id="cf-level" required><option value="">Choisir</option><option>Je débute</option><option>Je me débrouille un peu</option><option>Intermédiaire</option><option>Avancé</option></select></div>
+<div class="field"><label for="cf-start">Quand voulez-vous commencer ? *</label><select id="cf-start" required><option value="">Choisir</option><option>Dès que possible</option><option>Dans le mois</option><option>Dans 1 à 3 mois</option><option>Je me renseigne</option></select></div>
+<div class="field"><label for="cf-time">Vos disponibilités *</label><select id="cf-time" required><option value="">Choisir</option><option>Matin</option><option>Après-midi</option><option>Soir</option><option>Week-end</option></select></div>
+<div class="field"><label for="cf-who">Le cours est pour *</label><select id="cf-who" required><option value="">Choisir</option><option>Moi-même</option><option>Mon enfant</option><option>Un groupe ou une entreprise</option></select></div>
+<div class="field"><label for="cf-budget">Budget mensuel prévu</label><input type="text" id="cf-budget" /></div>
+</div></fieldset>
+<fieldset class="step"><legend>3. Vos coordonnées</legend><div class="form-grid-2"><div class="field"><label for="cf-name">Nom et prénom *</label><input type="text" id="cf-name" required autocomplete="name"/></div>
+<div class="field"><label for="cf-phone">Votre numéro WhatsApp *</label><input type="tel" id="cf-phone" required autocomplete="tel"/></div>
+<div class="field"><label for="cf-area">Quartier</label><input type="text" id="cf-area" /></div>
+</div></fieldset>
+<label class="consent-row"><input type="checkbox" id="cf-consent" required/> <span>J’accepte que ces informations soient transmises à OriLing pour mon orientation.</span></label>
+<button type="submit" class="btn btn-accent btn-lg btn-full">Recevoir mon orientation sur WhatsApp</button>
+<p class="small-muted">WhatsApp s’ouvre avec votre fiche déjà remplie. Appuyez sur « Envoyer » pour nous la transmettre.</p>
+<div id="cf-done" class="feedback-box hidden" role="status"><a id="cf-link" target="_blank" rel="noopener noreferrer">WhatsApp ne s’est pas ouvert ? Touchez ici pour envoyer votre fiche.</a></div>
+</form>
+</div>
+</section>
+
+<!-- 4. CLUBS & ESPACES -->
+      <section id="view-centres" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header">
+            <span class="eyebrow">Répertoire Bénin & Ghana</span>
+            <h1>Clubs de langues & Espaces culturels et institutionnels</h1>
+          </div>
+          <div class="pill-tabs" id="directory-category-tabs" style="margin-bottom:1.1rem;">
+            <button type="button" class="tab-pill active" data-dir-cat="all">Tous (Clubs & Espaces)</button>
+            <button type="button" class="tab-pill" data-dir-cat="club">Clubs de langues</button>
+            <button type="button" class="tab-pill" data-dir-cat="espace_culturel">Espaces culturels & institutionnels</button>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="filter-dir-search" placeholder="Rechercher un nom, une ville…" />
+            <select id="filter-dir-country" aria-label="Pays"><option value="">Tous les pays</option></select>
+            <select id="filter-dir-city"><option value="">Toutes les villes</option></select>
+            <select id="filter-dir-lang" aria-label="Langue pratiquée"><option value="">Toutes les langues</option></select>
+            <select id="filter-dir-activity" aria-label="Activité"><option value="">Toutes les activités</option></select>
+            <select id="filter-dir-mode" class="hidden" aria-label="Modalité de participation"><option value="">Toutes les modalités</option><option value="presentiel">Présentiel</option><option value="en_ligne">En ligne</option><option value="hybride">Hybride</option></select>
+            <button type="button" class="btn btn-outline btn-sm" id="reset-dir-filters">Réinitialiser</button>
+          </div>
+          <p class="small-muted" id="dir-count" role="status" aria-live="polite"></p>
+          <div id="directory-grid" class="grid-2"></div>
+        </div>
+      </section>
+
+      <!-- 5. PRATIQUE MULTILINGUE -->
+      <section id="view-practice" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header">
+            <span class="eyebrow">Pratique gratuite multilingue</span>
+            <h1>Apprenez et pratiquez gratuitement dans 8 langues</h1>
+            <p>Le choix de la langue d’interface (FR/EN) est indépendant de la langue étudiée.</p>
+          </div>
+          <div class="card-surface decor-gradient" style="margin-bottom:1.5rem;">
+            <h2 style="font-size:1.05rem;">Mon parcours d’entraînement personnalisé</h2>
+            <div class="form-grid-2" style="margin-top:0.75rem;">
+              <div class="field"><label for="pr-lang-select">Langue à apprendre</label><select id="pr-lang-select"><option>Anglais</option><option>Français</option><option>Mandarin</option><option>Allemand</option><option>Espagnol</option><option>Portugais</option><option>Italien</option><option>Russe</option></select></div>
+              <div class="field"><label for="pr-level-select">Niveau</label><select id="pr-level-select"><option value="debutant">Débutant</option><option value="intermediaire">Intermédiaire</option><option value="avance">Avancé</option></select></div>
+              <div class="field"><label for="pr-goal-select">Objectif</label><select id="pr-goal-select"><option>Voyager</option><option>Étudier à l'étranger</option><option>Obtenir une bourse</option><option>Travailler à l'international</option><option>Développer son activité</option><option>Communiquer avec d'autres pays</option><option>Apprendre par passion</option></select></div>
+              <div class="field"><label for="pr-skill-select">Compétence</label><select id="pr-skill-select"><option value="prononciation">Prononciation (écouter, répéter)</option><option value="themes">Vocabulaire thématique</option><option value="dialogues">Dialogues et situations</option><option value="quiz">Quiz de connaissances</option><option value="vocabulaire">1. Vocabulaire</option><option value="grammaire">2. Grammaire</option><option value="comprehension_ecrite">3. Compréhension écrite</option><option value="comprehension_orale">4. Compréhension orale</option><option value="expression_ecrite">5. Expression écrite</option><option value="expression_orale">6. Expression orale</option><option value="defis">7. Défis (7 / 14 / 30 j)</option></select></div>
+            </div>
+          </div>
+          <div id="practice-workspace"></div>
+        </div>
+      </section>
+
+      <!-- 6. CHALLENGES & VIDEO -->
+      <section id="view-challenges" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header"><span class="eyebrow">Défis linguistiques gratuits</span><h1>30 Days Speaking Challenge & Parcours 7 / 14 / 30 jours</h1></div>
+          <div class="program-selector-row">
+            <div class="pill-tabs" id="challenge-duration-tabs"><button type="button" class="tab-pill" data-duration="7">Défi 7 jours</button><button type="button" class="tab-pill" data-duration="14">Défi 14 jours</button><button type="button" class="tab-pill active" data-duration="30">Défi 30 jours</button></div>
+            <div>Progression : <strong id="challenge-progress-label">0 / 30 jours</strong></div>
+          </div>
+          <div class="progress-bar-outer"><div class="progress-bar-inner" id="challenge-progress-bar" style="width:0%"></div></div>
+          <div class="grid-challenge-layout">
+            <div class="card-surface"><h3>Jours</h3><div id="challenge-days-grid" class="days-grid"></div></div>
+            <div class="card-surface" id="challenge-day-detail"></div>
+          </div>
+          <div class="video-workspace" id="video-submission-zone">
+            <div class="grid-2">
+              <form id="video-submit-form" class="card-surface form-stack">
+                <div class="card-top-row"><span class="badge badge-accent">Video Submission</span><span class="small-muted">Relecture locale</span></div>
+                <h2>Prévisualiser et noter ma vidéo quotidienne</h2>
+                <p class="small-muted">La vidéo reste localement sur votre navigateur pour votre auto-évaluation.</p>
+                <div class="field"><label for="video-day-select">Jour correspondant</label><select id="video-day-select"></select></div>
+                <div class="drop-zone" id="video-drop-zone"><input type="file" id="video-file-input" accept="video/*" class="hidden-file-input" /><p><strong>Glissez votre vidéo ici</strong> ou</p><button type="button" class="btn btn-outline btn-sm" id="video-pick-btn">Sélectionner une vidéo</button><p class="small-muted" id="video-file-name">Aucun fichier sélectionné</p></div>
+                <div id="video-preview-container" class="video-preview-wrap hidden"><video id="video-preview-player" controls playsinline></video></div>
+                <div class="field"><label for="video-comment">Notes personnelles</label><textarea id="video-comment" rows="2"></textarea></div>
+                <div id="video-feedback" class="feedback-box hidden"></div>
+                <button type="submit" class="btn btn-accent btn-lg btn-full">Enregistrer dans mon historique local</button>
+              </form>
+              <div class="card-surface"><div class="card-top-row"><h3>My Video Progress</h3><span class="badge badge-indigo" id="video-count-badge">0 vidéo(s)</span></div><div id="video-history-list" class="video-history-stack"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. OFFRES & COACHING -->
+      <section id="view-coaching" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header">
+            <span class="eyebrow">Gratuit vs Premium</span>
+            <h1>Offres & Coaching Ori<span class="accent-coral">L</span>ing</h1>
+            <p>Choisissez entre la pratique gratuite, les produits Practice Plus sur Chariow ou le coaching VIP mensuel.</p>
+          </div>
+          <div class="grid-3">
+            <article class="pricing-card">
+              <div>
+                <span class="badge badge-verified">Accès gratuit</span>
+                <h2>FREE</h2>
+                <p class="price-tag">0 FCFA</p>
+                <ul class="clean-list"><li>✓ Pratique gratuite (8 langues)</li><li>✓ Vocabulaire, grammaire & exercices</li><li>✓ Défis 7, 14 et 30 jours</li><li>✓ Répertoire complet</li></ul>
+              </div>
+              <a href="#practice" class="btn btn-outline btn-full" data-route="practice" data-track="offer_click" data-t-offer="FREE" data-t-action="access_free" data-t-location="offres">Accéder gratuitement</a>
+            </article>
+            <article class="pricing-card">
+              <div>
+                <span class="badge badge-indigo">Produits numériques — Achat unique</span>
+                <h2>PRACTICE PLUS</h2>
+                <p class="price-tag">À partir de 20 000 FCFA</p>
+                <ul class="clean-list"><li>✓ <strong>English Immersion Kit</strong> — 20 000 FCFA</li><li>✓ <strong>French Learning Guide</strong> — 30 000 FCFA</li><li>✓ Achat sécurisé via Chariow</li></ul>
+              </div>
+              <button type="button" class="btn btn-primary btn-full scroll-to-plus" data-track="offer_click" data-t-offer="PRACTICE_PLUS" data-t-action="view_products" data-t-location="offres">Voir les deux produits</button>
+            </article>
+            <article class="pricing-card pricing-vip decor-gradient">
+              <div>
+                <span class="badge badge-accent">Accompagnement individuel</span>
+                <h2>VIP COACHING</h2>
+                <p class="price-tag">20 000 FCFA / mois</p>
+                <div class="soft-box" style="margin-bottom:0.75rem;font-size:0.78rem;border-color:#fb7d63;"><strong>Prérequis obligatoire :</strong> le kit de 20 000 FCFA doit être acheté séparément et obligatoirement avant le coaching.</div>
+                <ul class="clean-list"><li>✓ Évaluation initiale & plan personnalisé</li><li>✓ Corrections & séances en ligne</li><li>✓ Évaluation finale</li></ul>
+                <div class="soft-box" style="margin-top:0.75rem;font-size:0.8rem;"><div><strong>3 mois :</strong> 80 000 FCFA au total, kit compris</div><div><strong>6 mois :</strong> 140 000 FCFA au total, kit compris</div></div>
+              </div>
+              <div class="form-stack" style="gap:0.5rem;">
+                <a href="https://mmbzwksh.mychariow.store/prd_5rsa7ibh" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-full" data-track="chariow_click" data-t-product="english_immersion_kit" data-t-price="20000" data-t-offer="VIP_COACHING" data-t-location="offres_vip">1. Acheter le kit obligatoire (20 000 FCFA)</a>
+                <button type="button" class="btn btn-accent btn-full coaching-select-btn" data-offer="VIP COACHING" data-track="offer_click" data-t-offer="VIP_COACHING" data-t-action="request_coaching" data-t-location="offres">2. Demander le coaching VIP</button>
+              </div>
+            </article>
+          </div>
+          <section id="practice-plus" class="practice-plus-block" aria-labelledby="pp-title">
+            <div class="section-head" style="margin-bottom:1.4rem;">
+              <span class="eyebrow">Practice Plus</span>
+              <h2 id="pp-title">Deux produits distincts, chacun avec son propre achat</h2>
+              <p class="small-muted" style="margin:0;">Chaque produit est vendu séparément sur Chariow, avec son prix et son bouton d’achat.</p>
+            </div>
+            <div class="grid-2 product-grid">
+              <article class="card-surface product-card" id="product-english-kit">
+                <div>
+                  <div class="badges-row"><span class="badge badge-indigo">Pour apprendre l’anglais</span><span class="badge badge-verified">Achat unique</span></div>
+                  <figure class="product-video">
+                    <video controls preload="none" playsinline poster="images/resources/english-immersion-90-days-poster.jpg" width="576" height="576" data-video="english_immersion_90_days">
+                      <source src="videos/english-immersion-90-days.mp4" type="video/mp4" />
+                      <p>Votre navigateur ne peut pas lire cette vidéo. <a href="videos/english-immersion-90-days.mp4">Télécharger la vidéo</a>.</p>
+                    </video>
+                    <figcaption>Présentation du programme de 90 jours d’immersion en anglais</figcaption>
+                  </figure>
+                  <h3>English Immersion Kit</h3>
+                  <p class="small-muted">Kit numérique « 90 Jours d’immersion en Anglais avec Ori<span class="accent-coral">L</span>ing ».</p>
+                  <p class="price-tag">20 000 FCFA</p>
+                  <ul class="clean-list"><li>✓ Achat unique du kit complet</li><li>✓ Programme structuré sur 90 jours</li><li>✓ Accès direct via Chariow</li></ul>
+                </div>
+                <a href="https://mmbzwksh.mychariow.store/prd_5rsa7ibh" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" style="margin-top:1.1rem;" data-track="chariow_click" data-t-product="english_immersion_kit" data-t-price="20000" data-t-offer="PRACTICE_PLUS" data-t-location="offres_practice_plus">Acheter le kit (20 000 FCFA)</a>
+              </article>
+              <article class="card-surface product-card" id="product-french-guide">
+                <div>
+                  <div class="badges-row"><span class="badge badge-indigo">Pour les anglophones qui apprennent le français</span><span class="badge badge-verified">Achat unique</span></div>
+                  <figure class="product-video product-video-portrait">
+                    <video controls preload="none" playsinline poster="images/resources/french-learning-guide-poster.jpg" width="368" height="656" data-video="french_learning_guide">
+                      <source src="videos/french-learning-guide.mp4" type="video/mp4" />
+                      <p>Votre navigateur ne peut pas lire cette vidéo. <a href="videos/french-learning-guide.mp4">Télécharger la vidéo</a>.</p>
+                    </video>
+                    <figcaption>Presentation of the French Learning Guide (in English)</figcaption>
+                  </figure>
+                  <h3>French Learning Guide</h3>
+                  <p class="small-muted">Guide d’apprentissage du français destiné aux personnes anglophones qui souhaitent apprendre le français.</p>
+                  <p class="price-tag">30 000 FCFA</p>
+                  <ul class="clean-list"><li>✓ Produit distinct du English Immersion Kit</li><li>✓ Accès direct via Chariow</li></ul>
+                </div>
+                <a href="https://mmbzwksh.mychariow.store/prd_z2vq619y" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-full" style="margin-top:1.1rem;" data-track="chariow_click" data-t-product="french_learning_guide" data-t-price="30000" data-t-offer="PRACTICE_PLUS" data-t-location="offres_practice_plus">Acheter le guide (30 000 FCFA)</a>
+              </article>
+            </div>
+          </section>
+          <form id="coaching-form" class="card-surface form-stack" style="margin-top:2rem;max-width:760px;">
+            <h3>Demander votre accompagnement VIP Coaching</h3>
+            <div class="form-grid-2">
+              <div class="field"><label for="coach-name">Nom et prénom *</label><input id="coach-name" required /></div>
+              <div class="field"><label for="coach-contact">WhatsApp ou E-mail *</label><input id="coach-contact" required /></div>
+              <div class="field"><label for="coach-plan">Parcours souhaité *</label><select id="coach-plan"><option value="VIP Coaching — Parcours 3 mois (80 000 FCFA total, kit compris)">Parcours 3 mois — 80 000 FCFA total, kit compris</option><option value="VIP Coaching — Parcours 6 mois (140 000 FCFA total, kit compris)">Parcours 6 mois — 140 000 FCFA total, kit compris</option><option value="VIP Coaching — Mensuel (20 000 FCFA/mois + kit 20 000 FCFA)">Mensuel (20 000 FCFA/mois + kit 20 000 FCFA)</option></select></div>
+              <div class="field"><label for="coach-lang">Langue & niveau</label><input id="coach-lang" /></div>
+            </div>
+            <label class="consent-row"><input type="checkbox" id="coach-kit-check" /> <span>Je comprends que le kit numérique (20 000 FCFA) est obligatoire avant le démarrage du coaching.</span></label>
+            <label class="consent-row"><input type="checkbox" id="coach-consent" /> <span>J’accepte d’envoyer ces informations à Ori<span class="accent-coral">L</span>ing via WhatsApp.</span></label>
+            <div id="coach-feedback" class="feedback-box hidden"></div>
+            <button type="submit" class="btn btn-accent">Envoyer ma demande sur WhatsApp</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- 8. OPPORTUNITÉS -->
+      <section id="view-opportunites" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header"><span class="eyebrow">Ori<span class="accent-coral">L</span>ing Opportunities</span><h1>Certifications officielles & Passerelle Opportunités</h1><p>Deux parcours distincts : consulter les portails officiels pour vous informer et vous inscrire à l’examen, ou demander un accompagnement pour le préparer.</p></div>
+          <div class="action-row" style="margin-bottom:1.25rem;"><button type="button" class="btn btn-primary cert-jump" data-jump="cert-portals">1. Consulter les portails officiels</button><button type="button" class="btn btn-accent cert-jump" data-jump="cert-prep">2. Demander un accompagnement</button></div>
+          <h2 id="cert-portals" class="anchor-offset">1. Portails officiels par langue</h2>
+          <p class="small-muted">Niveaux, épreuves, conditions, dates, centres d’examen, inscription et frais : tout se consulte et se règle directement auprès de l’organisme.</p>
+          <div class="filter-bar"><input type="search" id="filter-opp-search" placeholder="Rechercher un test, un usage…" /><select id="filter-opp-lang" aria-label="Langue"><option value="">Toutes langues</option></select></div>
+          <div id="opportunities-grid"></div>
+          <div class="fee-box soft-box" role="note"><strong>Deux types de frais, à ne pas confondre</strong><ul class="clean-list"><li>• <strong>Frais d’examen</strong> : fixés par l’organisme officiel et payés directement à celui-ci.</li><li>• <strong>Frais de préparation</strong> : fixés indépendamment par le centre spécialisé, selon sa formule et ses services.</li></ul><p class="small-muted" style="margin:0.4rem 0 0;">La préparation ne comprend pas automatiquement l’inscription à l’examen.</p></div>
+          <section id="cert-prep" class="anchor-offset">
+            <h2>2. Demander un accompagnement pour la préparation</h2>
+            <p class="small-muted">OriLing étudie votre demande et vous oriente vers un centre spécialisé dans la certification choisie, selon les possibilités confirmées.</p>
+            <form id="cert-prep-form" class="card-surface form-stack" novalidate>
+              <div class="form-grid-2">
+                <div class="field"><label for="cp-name">Nom et prénom *</label><input type="text" id="cp-name" autocomplete="name" /></div>
+                <div class="field"><label for="cp-phone">Numéro WhatsApp *</label><input type="tel" id="cp-phone" autocomplete="tel" /></div>
+                <div class="field"><label for="cp-cert">Certification visée *</label><select id="cp-cert"></select></div>
+                <div class="field"><label for="cp-level">Niveau actuel *</label><select id="cp-level"><option value="">Choisir</option><option>Débutant</option><option>Intermédiaire</option><option>Avancé</option><option>Je ne sais pas</option></select></div>
+                <div class="field"><label for="cp-city">Ville *</label><input type="text" id="cp-city" /></div>
+                <div class="field"><label for="cp-format">Format souhaité</label><select id="cp-format"><option>Indifférent</option><option>Présentiel</option><option>En ligne</option></select></div>
+                <div class="field"><label for="cp-date">Date d’examen visée (facultatif)</label><input type="text" id="cp-date" placeholder="Ex. : juin 2027" /></div>
+              </div>
+              <label class="consent-row"><input type="checkbox" id="cp-consent" /> <span>J’accepte que ces informations soient utilisées pour traiter ma demande. *</span></label>
+              <div id="cp-feedback" class="feedback-box hidden" role="status" aria-live="polite"></div>
+              <button type="submit" class="btn btn-accent btn-full">Préparer ma demande sur WhatsApp</button>
+            </form>
+          </section>
+          <div class="card-surface decor-gradient" style="margin-top:1.75rem;flex-direction:row;flex-wrap:wrap;align-items:center;gap:1rem;">
+            <div><h3>Veille opportunités & bourses</h3><p class="small-muted" style="margin:0;">Rejoignez la chaîne WhatsApp Ori<span class="accent-coral">L</span>ing pour suivre les appels à candidatures.</p></div>
+            <a href="https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-track="social_click" data-t-network="whatsapp_channel" data-t-location="opportunites">Rejoindre notre chaîne WhatsApp</a>
+          </div>
+          <section class="resources-block" aria-labelledby="res-title">
+            <span class="eyebrow">Ressources utiles</span>
+            <h2 id="res-title">Évaluer son niveau d’anglais</h2>
+            <div class="card-surface resource-card">
+              <div>
+                <div class="badges-row" style="justify-content:flex-start;"><span class="badge badge-indigo">Service externe et indépendant</span><span class="badge badge-accent">Anglais</span></div>
+                <h3>EF SET</h3>
+                <p>EF SET est un service indépendant qui permet d’évaluer son niveau d’anglais et, selon le test choisi, d’obtenir un certificat aligné sur le CECRL.</p>
+                <p class="small-muted">EF SET est un service externe, indépendant d’OriLing : le certificat est délivré par EF SET et non par OriLing. OriLing ne garantit pas son acceptation par toutes les universités, entreprises ou procédures de mobilité.</p>
+                <p class="small-muted" style="margin:0;">Tests disponibles : <a class="inline-link" href="https://www.efset.org/fr/ef-set-50/" target="_blank" rel="noopener noreferrer" data-track="ef_set_click" data-t-target="ef_set_50" data-t-location="opportunites">test EF SET 50 minutes</a> · <a class="inline-link" href="https://www.efset.org/fr/4-skill/" target="_blank" rel="noopener noreferrer" data-track="ef_set_click" data-t-target="ef_set_4_skill" data-t-location="opportunites">test EF SET 4 compétences</a></p>
+              </div>
+              <a href="https://www.efset.org/fr/" target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-track="ef_set_click" data-t-target="ef_set_home" data-t-location="opportunites">Passer le test gratuitement</a>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- 9. COMMUNAUTÉ -->
+      <section id="view-communaute" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header"><span class="eyebrow">Ori<span class="accent-coral">L</span>ing Community</span><h1>Communauté & Réseaux officiels Ori<span class="accent-coral">L</span>ing</h1></div>
+          <div class="grid-3" style="margin-bottom:2.25rem;">
+            <div class="card-surface card-flex-col decor-gradient"><div><span class="badge badge-indigo">Facebook officiel</span><h3>Actualités & Orientations</h3><p class="small-muted">Suivez nos conseils et découvertes de structures.</p></div><a href="https://www.facebook.com/profile.php?id=61591457047743" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="margin-top:0.9rem;" data-track="social_click" data-t-network="facebook" data-t-location="communaute">Suivre OriLing sur Facebook</a></div>
+            <div class="card-surface card-flex-col decor-gradient"><div><span class="badge badge-accent">Chaîne WhatsApp</span><h3>Alertes & Défis</h3><p class="small-muted">Défis hebdomadaires et opportunités linguistiques.</p></div><a href="https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm" style="margin-top:0.9rem;" data-track="social_click" data-t-network="whatsapp_channel" data-t-location="communaute">Rejoindre notre chaîne WhatsApp</a></div>
+            <div class="card-surface card-flex-col"><div><span class="badge badge-verified">Pratique locale</span><h3>Clubs & Espaces</h3><p class="small-muted">Parcourez les <span id="club-count">13</span> clubs et les espaces culturels au Bénin et au Ghana pour pratiquer avec d’autres personnes.</p></div><button type="button" class="btn btn-outline btn-sm jump-directory" data-cat="club" style="margin-top:0.9rem;">Voir les clubs & espaces</button></div>
+          </div>
+          <h2>Envie de suivre des cours ?</h2>
+          <a href="#partenaires" class="btn btn-accent" data-route="partenaires">Trouver mon centre de langue</a>
+          <div class="card-surface decor-gradient cta-banner">
+            <div><h3>Vous représentez une structure ?</h3><p class="small-muted" style="margin:0;">Centre, club, association ou institution : proposez une collaboration à OriLing.</p></div>
+            <a href="#collaborer" class="btn btn-accent" data-route="collaborer" data-track="cta_click" data-t-button="community_collaborate" data-t-section="communaute">Collaborer avec OriLing</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. PASSEPORT -->
+      <section id="view-passeport" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header"><span class="eyebrow">Suivi personnel</span><h1>My Language Passport</h1></div>
+          <div class="soft-box local-note" role="note"><strong>Données enregistrées sur cet appareil.</strong> Il n’existe pas de compte en ligne : votre progression est conservée dans ce navigateur, n’est ni synchronisée ni sauvegardée sur un serveur, et disparaît si vous videz les données du navigateur.</div>
+          <div class="passport-banner card-surface decor-gradient">
+            <div class="passport-identity"><div class="avatar-circle" id="passport-avatar">OL</div><div><h2 id="passport-user-name">Apprenant Ori<span class="accent-coral">L</span>ing</h2><p id="passport-user-meta" class="small-muted"></p></div></div>
+            <button type="button" class="btn btn-primary btn-sm" id="passport-edit-btn">Configurer mon profil</button>
+          </div>
+          <div class="grid-4" style="margin-top:1.4rem;">
+            <div class="stat-card"><span class="small-muted">Jours challenge</span><strong class="stat-value" id="stat-days">0</strong></div>
+            <div class="stat-card"><span class="small-muted">Exercices validés</span><strong class="stat-value" id="stat-exercises">0</strong></div>
+            <div class="stat-card"><span class="small-muted">Vidéos enregistrées</span><strong class="stat-value" id="stat-videos">0</strong></div>
+            <div class="stat-card"><span class="small-muted">Orientations préparées</span><strong class="stat-value" id="stat-orientations">0</strong></div>
+          </div>
+          <div class="grid-2" style="margin-top:1.4rem;">
+            <div class="card-surface">
+              <h3>Progression par programme</h3>
+              <div class="progress-item"><div class="progress-labels"><span>Challenge 30 jours</span><span id="pp-challenge-pct">0%</span></div><div class="progress-bar-outer"><div class="progress-bar-inner" id="pp-challenge-bar" style="width:0%"></div></div></div>
+              <div class="progress-item"><div class="progress-labels"><span>Vidéos locales</span><span id="pp-video-pct">0%</span></div><div class="progress-bar-outer"><div class="progress-bar-inner" id="pp-video-bar" style="width:0%"></div></div></div>
+              <div class="progress-item"><div class="progress-labels"><span>Pratique multilingue</span><span id="pp-practice-pct">0%</span></div><div class="progress-bar-outer"><div class="progress-bar-inner" id="pp-practice-bar" style="width:0%"></div></div></div>
+            </div>
+            <div class="card-surface"><h3>Historique d’apprentissage</h3><div id="passport-history-list" class="activity-stack"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. COLLABORER AVEC ORILING -->
+      <section id="view-collaborer" class="view-section hidden">
+        <div class="container page-wrap">
+          <div class="page-header">
+            <span class="eyebrow">Partenariats</span>
+            <h1>Collaborer avec Ori<span class="accent-coral">L</span>ing</h1>
+            <p>Vous représentez un centre linguistique, un club de langues, une association ou une institution ?</p>
+            <p>Vous souhaitez faire connaître votre structure ou développer un partenariat avec Ori<span class="accent-coral">L</span>ing ?</p>
+            <p>Nous sommes ouverts aux collaborations avec les acteurs qui partagent notre ambition : faciliter l’apprentissage des langues et l’accès aux opportunités internationales.</p>
+            <p><strong>Présentez-nous votre structure ou votre proposition de collaboration.</strong></p>
+          </div>
+          <div class="grid-orientation">
+            <form id="collab-form" class="card-surface form-stack" novalidate>
+              <h2>Formulaire de collaboration</h2>
+              <p class="small-muted" style="margin:0;">Les champs marqués d’un * sont obligatoires.</p>
+              <div class="form-grid-2">
+                <div class="field"><label for="collab-name">Nom et prénom *</label><input type="text" id="collab-name" name="nom_prenom" autocomplete="name" required /></div>
+                <div class="field"><label for="collab-email">Adresse e-mail *</label><input type="email" id="collab-email" name="email" autocomplete="email" required /></div>
+                <div class="field"><label for="collab-phone">Téléphone / WhatsApp *</label><input type="tel" id="collab-phone" name="telephone_whatsapp" autocomplete="tel" required /></div>
+                <div class="field"><label for="collab-org">Nom de l’organisation ou de la structure *</label><input type="text" id="collab-org" name="organisation" required /></div>
+                <div class="field"><label for="collab-type">Type de structure *</label><select id="collab-type" name="type_structure" required><option value="">Choisir</option><option>Centre linguistique</option><option>Club de langues</option><option>Association</option><option>Établissement d’enseignement</option><option>Enseignant ou formateur indépendant</option><option>Ambassadeur / apporteur de contacts</option><option>Institution</option><option>Autre partenaire</option></select></div>
+                <div class="field"><label for="collab-country">Pays *</label><input type="text" id="collab-country" name="pays" list="collab-country-list" autocomplete="country-name" required /><datalist id="collab-country-list"><option value="Bénin"></option><option value="Ghana"></option></datalist></div>
+                <div class="field"><label for="collab-city">Ville *</label><input type="text" id="collab-city" name="ville" autocomplete="address-level2" required /></div>
+                <div class="field"><label for="collab-langs">Langues concernées *</label><input type="text" id="collab-langs" name="langues" placeholder="Ex. : anglais, français…" required /></div>
+                <div class="field"><label for="collab-web">Site web ou réseaux sociaux (facultatif)</label><input type="text" id="collab-web" name="site_ou_reseaux" placeholder="https://…" /></div>
+                <div class="field"><label for="collab-kind">Type de collaboration souhaitée *</label><select id="collab-kind" name="type_collaboration" required><option value="">Choisir</option><option>Faire référencer ma structure</option><option>Partenariat avec OriLing</option><option>Intervention comme enseignant ou formateur</option><option>Devenir ambassadeur / apporteur de contacts</option><option>Autre proposition</option></select></div>
+              </div>
+              <div class="field"><label for="collab-message">Message ou présentation de la proposition *</label><textarea id="collab-message" name="message" rows="5" required></textarea></div>
+              <input type="text" name="_honey" id="collab-honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <label class="consent-row"><input type="checkbox" id="collab-consent" /> <span>J’accepte que ces informations soient utilisées par Ori<span class="accent-coral">L</span>ing pour traiter ma demande de collaboration. *</span></label>
+              <div id="collab-feedback" class="feedback-box hidden" role="status" aria-live="polite"></div>
+              <button type="submit" class="btn btn-accent btn-lg btn-full" id="collab-submit">Envoyer ma demande de collaboration</button>
+            </form>
+            <aside class="card-surface decor-gradient">
+              <h3>Contact officiel</h3>
+              <p class="small-muted">Pour toute demande générale ou de collaboration :</p>
+              <a href="mailto:oriling.contact@gmail.com" class="btn btn-primary btn-full" data-track="contact_click" data-t-method="email" data-t-location="collaborer">oriling.contact@gmail.com</a>
+              <div class="soft-divider"></div>
+              <p class="small-muted" style="margin:0;">Profils concernés : centres linguistiques, clubs de langues, associations, établissements d’enseignement, enseignants et formateurs indépendants, ambassadeurs et apporteurs de contacts, institutions et autres partenaires.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><span class="brand-wordmark footer-logo">Ori<span class="accent-coral">L</span>ing</span><p class="footer-note">Boussole pour un parcours linguistique réussi.</p><p class="footer-sub">Plus de 500 personnes déjà orientées — Bénin, Ghana & Afrique de l’Ouest.</p></div>
+        <div class="footer-col"><h4>Réseaux & Contact officiel</h4><a href="mailto:oriling.contact@gmail.com" data-track="contact_click" data-t-method="email" data-t-location="footer">oriling.contact@gmail.com</a><a href="https://wa.me/22943377431" target="_blank" rel="noopener noreferrer" data-track="contact_click" data-t-method="whatsapp" data-t-location="footer">WhatsApp : +229 43 37 74 31</a><a href="https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y" target="_blank" rel="noopener noreferrer" data-track="social_click" data-t-network="whatsapp_channel" data-t-location="footer">Rejoindre notre chaîne WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61591457047743" target="_blank" rel="noopener noreferrer" data-track="social_click" data-t-network="facebook" data-t-location="footer">Suivre OriLing sur Facebook</a></div>
+        <div class="footer-col"><h4>Informations & Langue</h4><a href="#collaborer" data-route="collaborer">Collaborer avec OriLing</a><button type="button" class="footer-link-btn" id="open-legal-modal">Mentions légales & Confidentialité</button><button type="button" class="footer-link-btn hidden" id="open-cookie-settings">Gérer mes préférences de mesure d’audience</button><button type="button" class="footer-link-btn" id="open-global-report">Signaler une information incorrecte</button><div class="lang-toggle" style="margin-top:0.4rem;"><button type="button" class="lang-btn active" data-ui-lang="fr">Français</button><button type="button" class="lang-btn" data-ui-lang="en">English</button></div></div>
+      </div>
+      <div class="footer-bottom">© <span id="current-year"></span> Ori<span class="accent-coral">L</span>ing — Boussole pour un parcours linguistique réussi.</div>
+    </footer>
+
+    <!-- ASSISTANT NEUTRE ORI -->
+    <div class="assistant-wrapper">
+      <button type="button" id="assistant-toggle" class="assistant-fab">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FB7D63" stroke-width="2.3" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polygon points="15 9 13 13 9 15 11 11 15 9" fill="#FB7D63"></polygon></svg>
+        <span>Ori – Votre assistant linguistique</span>
+      </button>
+      <div id="assistant-box" class="assistant-box hidden">
+        <div class="assistant-header">
+          <div style="display:flex;align-items:center;gap:0.5rem;">
+            <span class="ori-avatar-neutral"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2.2"><circle cx="12" cy="12" r="9"></circle><polygon points="15 9 13 13 9 15 11 11 15 9" fill="#FB7D63" stroke="#FB7D63"></polygon></svg></span>
+            <div><strong>Ori – Votre assistant linguistique</strong><div id="assistant-quota" class="assistant-sub">10/10 échanges restants</div></div>
+          </div>
+          <button type="button" id="assistant-close" class="icon-btn-white">✕</button>
+        </div>
+        <div id="assistant-messages" class="assistant-messages"></div>
+        <form id="assistant-form" class="assistant-form"><input type="text" id="assistant-input" maxlength="400" placeholder="Langue, partenaire, club ou exercice…" /><button type="submit" class="btn btn-accent btn-sm">Envoyer</button></form>
+      </div>
+    </div>
+
+    <div id="consent-banner" class="consent-banner hidden" role="dialog" aria-modal="false" aria-labelledby="consent-title">
+      <div class="consent-text">
+        <strong id="consent-title">Mesure d’audience</strong>
+        <p>Ori<span class="accent-coral">L</span>ing utilise Google Analytics 4 pour mesurer son audience de façon statistique (pages consultées, provenance des visiteurs, clics). Ces traceurs ne sont activés qu’avec votre accord ; aucun mot de passe ni contenu de formulaire n’est transmis. <button type="button" class="link-btn" id="consent-more">En savoir plus</button></p>
+      </div>
+      <div class="consent-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="consent-refuse">Refuser</button>
+        <button type="button" class="btn btn-primary btn-sm" id="consent-accept">Accepter</button>
+      </div>
+    </div>
+
+    <div id="oriling-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+      <div class="modal-panel"><div class="modal-head"><h3 id="modal-heading">Ori<span class="accent-coral">L</span>ing</h3><button type="button" class="modal-close-btn" id="modal-close-btn">✕</button></div><div id="modal-content"></div></div>
+    </div>
+  </body>
+</html>
